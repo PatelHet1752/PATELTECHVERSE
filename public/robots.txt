@@ -1,0 +1,5 @@
+# Configure your site domain in sitemap.xml and robots.txt before production deployment
+User-agent: *
+Allow: /
+
+Sitemap: https://pateltechverse.example/sitemap.xml
